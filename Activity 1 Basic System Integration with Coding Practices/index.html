@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information and Enrollment System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Student Information and Enrollment System</h1>
+
+        <!-- INPUT FORM: collects student and enrollment data in one place -->
+        <form id="studentForm" class="card" novalidate>
+            <h2>Student Information</h2>
+
+            <div class="form-group">
+                <label for="studentId">Student ID</label>
+                <input type="text" id="studentId" placeholder="e.g., 2026-001">
+                <span class="error" id="studentIdError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="e.g., Juan Dela Cruz">
+                <span class="error" id="fullNameError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Course</label>
+                <input type="text" id="course" placeholder="e.g., BS Information Technology">
+                <span class="error" id="courseError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="yearLevel">Year Level</label>
+                <select id="yearLevel">
+                    <option value="">-- Select year level --</option>
+                    <option value="First Year">First Year</option>
+                    <option value="Second Year">Second Year</option>
+                    <option value="Third Year">Third Year</option>
+                    <option value="Fourth Year">Fourth Year</option>
+                </select>
+                <span class="error" id="yearLevelError"></span>
+            </div>
+
+            <h2>Enrollment Information</h2>
+
+            <div class="form-group">
+                <label for="subjectName">Subject Name</label>
+                <input type="text" id="subjectName" placeholder="e.g., Introduction to Computing">
+                <span class="error" id="subjectNameError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="enrollmentStatus">Enrollment Status</label>
+                <select id="enrollmentStatus">
+                    <option value="">-- Select status --</option>
+                    <option value="Enrolled">Enrolled</option>
+                    <option value="Pending">Pending</option>
+                </select>
+                <span class="error" id="enrollmentStatusError"></span>
+            </div>
+
+            <div class="button-row">
+                <button type="submit">Submit</button>
+                <button type="reset" class="secondary" id="resetButton">Clear</button>
+            </div>
+        </form>
+
+        <!-- OUTPUT: student and enrollment information shown together -->
+        <section id="output" class="card hidden" aria-live="polite">
+            <h2>Student Information</h2>
+            <dl id="studentOutput"></dl>
+
+            <h2>Enrollment Information</h2>
+            <dl id="enrollmentOutput"></dl>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
